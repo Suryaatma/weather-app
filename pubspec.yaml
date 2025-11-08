@@ -1,0 +1,27 @@
+name: weather
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Mengganti ^3.9.2 menjadi format rentang yang direkomendasikan untuk Dart 3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # API CUACA: Paket HTTP untuk melakukan panggilan API ke OpenWeatherMap
+  http: ^1.1.0 
+  
+  # Icon style iOS
+  cupertino_icons: ^1.0.8 # Menggunakan versi 1.0.8 (lebih tinggi dari yang duplikat)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0 # Menggunakan versi yang lebih stabil dan umum (Anda memiliki ^5.0.0)
+
+flutter:
+  uses-material-design: true
